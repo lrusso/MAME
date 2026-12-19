@@ -7,16 +7,6 @@ A MAME emulator with mobile compatibility designed for running in pure JavaScrip
 - [MAME emulator](https://lrusso.github.io/MAME/MAME.htm)
 - [Demo booting a sample game](https://lrusso.github.io/MAME/MAME.htm?demo)
 
-## Screenshots:
-
-![alt screenshot1](https://lrusso.github.io/MAME/SCREENSHOT1.jpg)
-
-![alt screenshot2](https://lrusso.github.io/MAME/SCREENSHOT2.jpg)
-
-![alt screenshot3](https://lrusso.github.io/MAME/SCREENSHOT3.jpg)
-
-![alt screenshot4](https://lrusso.github.io/MAME/SCREENSHOT4.jpg)
-
 ## How to use it:
 
 Examples of loading local and online files can be found [here](https://github.com/lrusso/MAME/blob/main/MAME.htm#L162-L200) and [here](https://github.com/lrusso/MAME/blob/main/MAME.htm#L231-L264).
